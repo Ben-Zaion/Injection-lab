@@ -51,4 +51,4 @@ Open `/setup.php` again. It recreates the database with its initial fictional da
 
 This application is deliberately insecure. Do not deploy it to the public internet, put real credentials into it, or connect it to a production database. Keep the PHP server bound to `127.0.0.1`.
 
-*Ben Zaion.*
+*Ben Zaion.* 🐰
